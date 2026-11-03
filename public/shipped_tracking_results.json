@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-10-24T02:27:42.149Z",
-  "totalOrders": 812,
+  "updatedAt": "2026-11-03T01:55:22.405Z",
+  "totalOrders": 95,
   "stats": {
-    "checkedCount": 58737,
+    "checkedCount": 58742,
     "scannedCount": 22515,
-    "notScannedCount": 66585,
+    "notScannedCount": 66680,
     "inTransitCount": 32985,
     "deliveredCount": 421,
     "returnedCount": 73,
     "cancelledCount": 169,
-    "confirmedPercent": 6887
+    "confirmedPercent": 58864
   },
   "results": {
     "862399705016": {
@@ -2562581,6 +2562581,495 @@
       "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
     },
     "VNGH80388650615": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "862685592077": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862606521537": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862684291297": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862600141207": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862678110967": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862632140957": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862686881137": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862684961137": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862645411067": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862672500877": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862614830877": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862621441007": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862628570997": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862683290877": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862661490857": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862694070617": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862660800797": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862662520747": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862608980737": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862624260717": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862657650527": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862675860527": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862621560697": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862620690677": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862621020637": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862606680627": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862640830637": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862608250607": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862679480417": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862619260417": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862690740407": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862643530557": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862654790357": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862680760547": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862615700357": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862605620547": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862613070327": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862663650517": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862642600487": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862681120477": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862667310457": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862645940457": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862620120447": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862631840247": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "TTVN1121235733": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1125275032": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1123669538": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1122315531": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1123674740": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "GYMMG9XY": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "08:55:16 03/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "GYMMGLWT": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "08:55:16 03/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "SPXVN06941047643B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "GYMM7PCE": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "08:55:17 03/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "VNGH80033320919": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "08:55:17 03/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "VNGH80742020920": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMFGVX": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80476220920": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMLRAL": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMLRAF": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMLTFN": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMLTFU": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMFXHV": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80674110919": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMFK4Q": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "TTVN1129054640": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1126254640": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1122414939": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1125369536": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1129089936": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "VNGH80473210920": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "08:55:18 03/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "GYMMQXEK": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMREAV8": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80577580918": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMLCXW": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQL7R": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQ3PN": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQMF3": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80896790918": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQAQQ": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQ9X4": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQNRX": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMREAVB": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMMQGPE": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRED8Q": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "TTVN1129809935": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "TTVN1126589735": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "GYMRRDMC": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRM7FG": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRRGG7": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRRGCL": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRM7LH": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80669490919": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80611180918": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMRYA8E": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "GYMR8GAR": {
       "success": false,
       "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
     }
