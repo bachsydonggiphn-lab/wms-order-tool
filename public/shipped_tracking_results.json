@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-03T01:55:22.405Z",
-  "totalOrders": 95,
+  "updatedAt": "2026-11-08T03:15:23.538Z",
+  "totalOrders": 22,
   "stats": {
-    "checkedCount": 58742,
+    "checkedCount": 58746,
     "scannedCount": 22515,
-    "notScannedCount": 66680,
+    "notScannedCount": 66702,
     "inTransitCount": 32985,
     "deliveredCount": 421,
     "returnedCount": 73,
     "cancelledCount": 169,
-    "confirmedPercent": 58864
+    "confirmedPercent": 254186
   },
   "results": {
     "862399705016": {
@@ -2563070,6 +2563070,154 @@
       "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
     },
     "GYMR8GAR": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "862711520590": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862728070490": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862757840290": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862699619609": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862627739669": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862644109629": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862696319419": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862670659389": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "TTVN1122013957": {
+      "success": false,
+      "error": "Chưa hỗ trợ API"
+    },
+    "SPXVN06136367888B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06775161692B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06299203909B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "GYEGND97": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "10:15:21 08/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "SPXVN06792279859B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06364029894B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "VNGH80021271120": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "10:15:21 08/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "SPXVN06585455792B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06589152536B": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "GYEGUM8P": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "10:15:22 08/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "GYEGCD3Y": {
+      "success": true,
+      "data": {
+        "carrier": "ghn",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đã tạo đơn trên GHN (Bảo mật SĐT)",
+        "statusDetail": "Mã vận đơn tồn tại trên GHN (4 số cuối SĐT chưa khớp)",
+        "timeline": [
+          {
+            "time": "10:15:22 08/11/2026",
+            "statusText": "Đơn hàng tồn tại trên hệ thống GHN",
+            "location": "Cổng GHN",
+            "description": "Bưu kiện đã được ghi nhận trên hệ thống GHN."
+          }
+        ]
+      }
+    },
+    "VNGH80035851120": {
+      "success": false,
+      "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
+    },
+    "VNGH80376671120": {
       "success": false,
       "error": "Hệ thống GHN không phản hồi, vui lòng thử lại"
     }
