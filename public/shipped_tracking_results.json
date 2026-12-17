@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-15T01:26:19.972Z",
-  "totalOrders": 255,
+  "updatedAt": "2026-12-17T01:12:52.291Z",
+  "totalOrders": 48,
   "stats": {
-    "checkedCount": 58755,
+    "checkedCount": 58757,
     "scannedCount": 22515,
-    "notScannedCount": 66957,
+    "notScannedCount": 67005,
     "inTransitCount": 32985,
     "deliveredCount": 421,
     "returnedCount": 73,
     "cancelledCount": 169,
-    "confirmedPercent": 21930
+    "confirmedPercent": 116502
   },
   "results": {
     "862399705016": {
@@ -2564423,6 +2564423,268 @@
     "SPXVN06302769932B": {
       "success": false,
       "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "862953020434": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862975850344": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862986190494": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862964540474": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862926780454": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862960800434": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862992640184": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862974520164": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862964620384": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862913550084": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862991490074": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862981780254": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862984700254": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862943560254": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862933879963": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862912599963": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862928980184": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862925350154": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862934979933": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862914209903": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862912439903": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862982370084": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862946220084": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862905840034": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862927890024": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862957419793": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862962850004": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862981049973": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862948769963": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862971119743": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862993969733": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862984599763": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862969209763": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862901549643": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "862989669583": {
+      "success": false,
+      "carrier": "jt",
+      "error": "Không tìm thấy dữ liệu trên cổng J&T Express"
+    },
+    "SPXVN06420432323C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06921829277C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06325660348C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06960676208C": {
+      "success": true,
+      "data": {
+        "carrier": "spx",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Người bán đang chuẩn bị hàng",
+        "statusDetail": "Đơn hàng mới tạo, SPX chưa tới lấy",
+        "updatedAt": "01:48:16 17/12/2026",
+        "recipientLocation": "Mã SLS: VN263086011011S",
+        "timeline": [
+          {
+            "time": "01:48:16 17/12/2026",
+            "statusText": "Người bán đang chuẩn bị hàng",
+            "location": "Hệ thống Shopee Express (SPX)",
+            "description": "Mã sự kiện: F000"
+          },
+          {
+            "time": "01:48:15 17/12/2026",
+            "statusText": "SLSTN đã được tạo, đang gửi yêu cầu đến đối tác vận chuyển",
+            "location": "Hệ thống Shopee Express (SPX)",
+            "description": "Mã sự kiện: A000"
+          }
+        ]
+      }
+    },
+    "SPXVN06552956851C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06232157419C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06635907682C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06219999481C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06818614728C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06924642032C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06248247882C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06948074642C": {
+      "success": false,
+      "error": "Không tìm thấy dữ liệu vận đơn trên cổng SPX Express (spx.vn)"
+    },
+    "SPXVN06235165816C": {
+      "success": true,
+      "data": {
+        "carrier": "spx",
+        "statusCategory": "not_scanned",
+        "rawStatusText": "Đơn hàng đã được tạo",
+        "statusDetail": "Đơn hàng mới tạo, SPX chưa tới lấy",
+        "updatedAt": "02:10:16 17/12/2026",
+        "timeline": [
+          {
+            "time": "02:10:16 17/12/2026",
+            "statusText": "Đơn hàng đã được tạo",
+            "location": "Hệ thống Shopee Express (SPX)",
+            "description": ""
+          }
+        ]
+      }
     }
   }
 }
